@@ -1,0 +1,34 @@
+@"
+{
+  "personal": {
+    "name": "Gorkem Emetli",
+    "title": "Mechanical Design Engineer",
+    "location": "Izmir, TR",
+    "email": "example@mail.com",
+    "phone": "+90 5xx xxx xx xx",
+    "linkedin": "https://www.linkedin.com/in/your-profile"
+  },
+  "summary": "Short professional summary goes here.",
+  "skills": ["SolidWorks", "Ansys", "Python", "Manufacturing", "Automation"],
+  "experience": [
+    {
+      "company": "Company Name",
+      "role": "Role Title",
+      "start": "2022-01",
+      "end": "2024-12",
+      "highlights": [
+        "Did something measurable.",
+        "Built a tool that reduced effort by X%."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "University Name",
+      "degree": "BSc Mechanical Engineering",
+      "start": "2010",
+      "end": "2014"
+    }
+  ]
+}
+"@ | Set-Content -Encoding UTF8 .\sample\example_profile.json

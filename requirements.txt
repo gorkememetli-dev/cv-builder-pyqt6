@@ -1,0 +1,6 @@
+@"
+PyQt6
+python-docx
+reportlab
+Pillow
+"@ | Set-Content -Encoding UTF8 .\requirements.txt
